@@ -1,0 +1,87 @@
+.sidebar-contenedor {
+    width: 260px;
+    height: 100vh;
+    background-color: #1e293b; /* Azul pizarra oscuro profesional */
+    color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    position: fixed; /* Se queda fijo a la izquierda al hacer scroll */
+    left: 0;
+    top: 0;
+    box-shadow: 4px 0 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.sidebar-logo {
+    padding: 24px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar-logo h2 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #38bdf8; /* Azul celeste resaltado */
+}
+
+.badge-sistema {
+    background-color: #334155;
+    color: #94a3b8;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.sidebar-menu {
+    flex: 1;
+    padding: 20px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Estilos base de los botones de navegación */
+.menu-item {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    text-align: left;
+    padding: 14px 16px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Efecto Hover */
+.menu-item:hover {
+    background-color: #334155;
+    color: #f8fafc;
+}
+
+/* Estilo para el botón del módulo que está abierto actualmente */
+.menu-item.activo {
+    background-color: #2563eb; /* Azul React principal */
+    color: white;
+}
+
+.sidebar-pie {
+    padding: 20px;
+    border-top: 1px solid #334155;
+    background-color: #0f172a;
+}
+
+.sidebar-pie p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}

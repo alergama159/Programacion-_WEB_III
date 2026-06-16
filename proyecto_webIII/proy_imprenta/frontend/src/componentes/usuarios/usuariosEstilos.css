@@ -1,0 +1,128 @@
+.contenedor-modulo-usuarios {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.btn-primario-usuario {
+    background-color: #0d9488; /* Color Teal/Esmeralda para usuarios */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-primario-usuario:hover {
+    background-color: #0f766e;
+}
+
+.formulario-tarjeta-usuario {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.formulario-tarjeta-usuario h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-left: 4px solid #0d9488;
+    padding-left: 10px;
+}
+
+.btn-guardar-usuario {
+    background-color: #0d9488;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* Badges para Roles */
+.badge-rol {
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.rol-admin {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fca5a5;
+}
+
+.rol-op {
+    background-color: #f0fdf4;
+    color: #16a34a;
+    border: 1px solid #86efac;
+}
+/* --- Contenedor General del Módulo --- */
+.contenedor-modulo-usuarios {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+.encabezado-modulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.btn-primario-usuario {
+    background-color: #0d9488;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-primario-usuario:hover {
+    background-color: #0f766e;
+}
+
+/* --- Medidor de Fuerza de Contraseña --- */
+.contenedor-seguridad {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+.barra-progreso-fondo {
+    background-color: #e2e8f0;
+    height: 7px;
+    border-radius: 4px;
+    width: 100%;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.barra-progreso-lleno {
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s ease, background-color 0.4s ease;
+}
+
+/* Colores dinámicos del medidor */
+.barra-progreso-lleno.vacia { background-color: transparent; }
+.barra-progreso-lleno.debil { background-color: #ef4444; } /* Rojo */
+.barra-progreso-lleno.media { background-color: #f59e0b; } /* Naranja/Amarillo */
+.barra-progreso-lleno.fuerte { background-color: #22c55e; } /* Verde */
+
+.texto-seguridad.debil { color: #b91c1c; }
+.texto-seguridad.media { color: #b45309; }
+.texto-seguridad.fuerte { color: #15803d; }
+
+/* --- Deshabilitar botón si es inseguro --- */
+.btn-guardar-usuario:disabled {
+    background-color: #cbd5e1;
+    color: #94a3b8;
+    cursor: not-allowed;
+}

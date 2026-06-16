@@ -1,0 +1,219 @@
+/* Contenedor y estructura general del módulo */
+.contenedor-modulo {
+    padding: 30px;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #f8fafc;
+    min-height: 100vh;
+}
+
+.encabezado-modulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+}
+
+.encabezado-modulo h2 {
+    margin: 0;
+    color: #1e293b;
+}
+
+/* Botones principales */
+.btn-primario {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.2s;
+}
+
+.btn-primario:hover {
+    background-color: #1d4ed8;
+}
+
+/* Tarjeta y estructura de formularios */
+.formulario-tarjeta {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+}
+
+.formulario-tarjeta h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #1e293b;
+    border-left: 4px solid #2563eb;
+    padding-left: 10px;
+}
+
+.formulario-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-grupo label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.campo-grupo input {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo-grupo input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.contenedor-botones-form {
+    grid-column: span 2;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.btn-guardar {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-guardar:hover {
+    background-color: #059669;
+}
+
+.btn-cancelar {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-cancelar:hover {
+    background-color: #dc2626;
+}
+
+/* Alertas de Estado */
+.alerta-error {
+    background-color: #fee2e2;
+    color: #991b1b;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #fca5a5;
+}
+
+.alerta-exito {
+    background-color: #d1fae5;
+    color: #065f46;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid #a7f3d0;
+}
+
+/* Estilos de la Tabla */
+.tabla-contenedor {
+    background-color: white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    overflow-x: auto;
+}
+
+.tabla-sistema {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabla-sistema th {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-weight: 700;
+    padding: 16px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.tabla-sistema td {
+    padding: 16px;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 14px;
+}
+
+.tabla-sistema tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.texto-negrita {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.codigo-resaltado {
+    background-color: #f1f5f9;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+/* Botones de acción en la fila */
+.btn-accion {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 6px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.btn-editar:hover {
+    background-color: #fef3c7;
+}
+
+.tabla-vacia {
+    text-align: center;
+    color: #94a3b8;
+    font-style: italic;
+    padding: 40px !important;
+}
+/* Alineación de las acciones dentro de la tabla */
+.celda-acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-eliminar:hover {
+    background-color: #fee2e2; /* Fondo rojizo sutil al pasar el mouse */
+    border-radius: 4px;
+}
