@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { obtenerTrabajosPorClienteBD } from '../../servicios/trabajoServicio'; 
-// 1. IMPORTACIÓN CORREGIDA: Traemos jsPDF y el plugin por separado
+// 1. Traemos jsPDF 
 import { jsPDF } from 'jspdf';
 import autoTable from 'jspdf-autotable';
 
@@ -11,7 +11,7 @@ export default function BotonReporteCliente({ cliente }) {
         try {
             setCargando(true);
             
-            // 2. Traer los trabajos asociados desde el Backend (usando cliente_id interno)
+            // 2. Traer los trabajos asociados desde el Backend
             const trabajos = await obtenerTrabajosPorClienteBD(cliente.id);
 
             // 3. Inicializar el documento A4
@@ -21,7 +21,7 @@ export default function BotonReporteCliente({ cliente }) {
                 format: 'a4'
             });
 
-            // Colores corporativos (Gris oscuro de tu sidebar e iluminación morada)
+            // Colores corporativos 
             const colorPrimario = [30, 41, 59];  // #1e293b
             const colorAcento = [99, 102, 241];  // #6366f1
 
@@ -41,7 +41,7 @@ export default function BotonReporteCliente({ cliente }) {
             const fechaActual = new Date().toLocaleDateString();
             doc.text(`Fecha: ${fechaActual}`, 165, 26);
 
-            // 5. Bloque de Datos del Cliente (Usando tus propiedades: nombre y correo)
+            // 5. Bloque de Datos del Cliente 
             doc.setTextColor(...colorPrimario);
             doc.setFont('Helvetica', 'bold');
             doc.setFontSize(13);
@@ -79,16 +79,16 @@ export default function BotonReporteCliente({ cliente }) {
 
             const listaTrabajos = trabajos || [];
 
-            // Mapeo adaptado exactamente a tu tabla de MySQL
+            // Mapeo 
             const filas = listaTrabajos.map(t => ({
                 id: `#${t.id}`,
-                descripcion: t.descripcion || 'Sin descripción', // Mapeado a tu columna 'descripcion'
+                descripcion: t.descripcion || 'Sin descripción', 
                 cantidad: `${t.cantidad || 0} unid.`,
                 precio: `${parseFloat(t.precio_total || 0).toFixed(2)} Bs.`,
                 estado: (t.estado || 'Pendiente').toUpperCase()
             }));
 
-            // 7. SINTAXIS CORREGIDA: Llamamos a autoTable como función independiente pasándole el objeto doc
+            // 7. Llamamos a autoTable como función independiente pasándole el objeto doc
             autoTable(doc, {
                 columns: columnas,
                 body: filas,
